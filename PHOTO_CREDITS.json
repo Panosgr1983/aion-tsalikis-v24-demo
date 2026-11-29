@@ -1,0 +1,41 @@
+[
+  {
+    "file": "hero-1.jpg",
+    "source": "Unsplash",
+    "creator": "Clarity Coat",
+    "sourceUrl": "https://unsplash.com/photos/a-car-being-worked-on-in-a-car-body-shop-nr-9yu-ERTM",
+    "license": "Unsplash License",
+    "status": "ILLUSTRATIVE_ONLY",
+    "note": "Does not depict the Tsalikis business or premises. Client-approved authentic photography should replace it."
+  },
+  {
+    "file": "slide-2-and-gallery-1",
+    "source": "Pexels",
+    "creator": "Gustavo Fring",
+    "sourceUrl": "https://www.pexels.com/photo/person-using-paint-spray-gun-6870314/",
+    "assetUrl": "https://images.pexels.com/photos/6870314/pexels-photo-6870314.jpeg",
+    "license": "Pexels License — free to use",
+    "status": "ILLUSTRATIVE_ONLY",
+    "note": "Stock photograph; not a Tsalikis job or premises."
+  },
+  {
+    "file": "slide-3-and-gallery-2",
+    "source": "Pexels",
+    "creator": "Dextar Studio",
+    "sourceUrl": "https://www.pexels.com/photo/close-up-of-man-painting-car-details-14615263/",
+    "assetUrl": "https://images.pexels.com/photos/14615263/pexels-photo-14615263.jpeg",
+    "license": "Pexels License — free to use",
+    "status": "ILLUSTRATIVE_ONLY",
+    "note": "Stock photograph; not a Tsalikis job or premises."
+  },
+  {
+    "file": "slide-4-and-gallery-3",
+    "source": "Pexels",
+    "creator": "Melih Can",
+    "sourceUrl": "https://www.pexels.com/photo/auto-body-repair-in-garage-with-tools-35149611/",
+    "assetUrl": "https://images.pexels.com/photos/35149611/pexels-photo-35149611/free-photo-of-auto-body-repair-in-garage-with-tools.jpeg",
+    "license": "Pexels License — free to use",
+    "status": "ILLUSTRATIVE_ONLY",
+    "note": "Stock photograph of dent repair; not a Tsalikis job or premises."
+  }
+]
